@@ -3,6 +3,8 @@ Welcome to the Academic-Calendar-Assistant wiki!
 Table of content:
 1. [Project requirements](https://github.com/SEG4910-Group32/Academic-Calendar-Assistant/wiki#project-requirements)
 2. [Design](https://github.com/SEG4910-Group32/Academic-Calendar-Assistant/wiki#design)
+3. [How each team member contributed]()
+4. [Lessons learned]()
 
 # Project requirements
 
@@ -33,4 +35,6 @@ F22 | The application shall allow the user to unsubscribe from a schedule | x
 
 # Design
 
+# How each team member contributed
 
+# Lessons learned
