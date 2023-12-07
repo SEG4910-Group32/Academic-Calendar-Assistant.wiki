@@ -25,7 +25,11 @@ F14 | The application shall allow the users to share their schedule with other u
 F15 | The application shall allow the users to subscribe to schedules of other users using schedule id | x
 F16 | The application shall allow the users to search for a schedule using owner id | x
 F17 | The application shall allow the user to search for a schedule using schedule name | x
-
+F18 | The application shall allow the user to update their profile information | x
+F19 | The application shall allow the user to view and edit all their owned schedules | x
+F20 | The application shall allow the user to delete a schedule that they created | x
+F21 | The application shall ask for confirmation before allowing the user to delete a schedule they created | x
+F22 | The application shall allow the user to unsubscribe from a schedule | x
 
 # Design
 
