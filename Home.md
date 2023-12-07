@@ -34,7 +34,8 @@ F21 | The application shall ask for confirmation before allowing the user to del
 F22 | The application shall allow the user to unsubscribe from a schedule | x
 
 
-# How each team member contributed
+# Meeting minutes
+https://uottawa-my.sharepoint.com/personal/gsade077_uottawa_ca/_layouts/15/guestaccess.aspx?share=EU_DR_V2uINGv7U1k3RTa5MBycNG_44keuD2I_q1t6VMcw&e=0dC5qv
 
 # Lessons learned
 - Start coding early
