@@ -38,3 +38,12 @@ F22 | The application shall allow the user to unsubscribe from a schedule | x
 # How each team member contributed
 
 # Lessons learned
+- Start coding early
+- Spend less time on PoC
+- Focus on the foundation of the project
+- Establish Architecture
+- Flesh out Data Schemas
+- Integrating testing early
+- No drastic changes to architecture mid-development
+- Constructive feedback, Share opinions and Brainstorm
+- Focusing more on having high quality meetings
