@@ -1,7 +1,7 @@
 Welcome to the Academic-Calendar-Assistant wiki!
 
 Table of content:
-1. [Project requirements]()
+1. [Project requirements](https://github.com/SEG4910-Group32/Academic-Calendar-Assistant/wiki#project-requirements)
 2. [Design]()
 
 # Project requirements
