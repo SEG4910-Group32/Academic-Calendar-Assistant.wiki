@@ -2,9 +2,9 @@ Welcome to the Academic-Calendar-Assistant wiki!
 
 Table of content:
 1. [Project requirements](https://github.com/SEG4910-Group32/Academic-Calendar-Assistant/wiki#project-requirements)
-2. [Design](https://github.com/SEG4910-Group32/Academic-Calendar-Assistant/wiki#design)
-3. [How each team member contributed](https://github.com/SEG4910-Group32/Academic-Calendar-Assistant/wiki#how-each-team-member-contributed)
-4. [Lessons learned](https://github.com/SEG4910-Group32/Academic-Calendar-Assistant/wiki#lessons-learned)
+2. [How each team member contributed](https://github.com/SEG4910-Group32/Academic-Calendar-Assistant/wiki#how-each-team-member-contributed)
+3. [Lessons learned](https://github.com/SEG4910-Group32/Academic-Calendar-Assistant/wiki#lessons-learned)
+4. [Link to trello with sprint stories](https://trello.com/b/g6x22847/t32-academic-calendar-assistant)
 
 # Project requirements
 
@@ -33,7 +33,6 @@ F20 | The application shall allow the user to delete a schedule that they create
 F21 | The application shall ask for confirmation before allowing the user to delete a schedule they created | x
 F22 | The application shall allow the user to unsubscribe from a schedule | x
 
-# Design
 
 # How each team member contributed
 
